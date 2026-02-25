@@ -2,7 +2,7 @@
   "name": "clawtruth",
   "display_name": "ClawTruth Protocol",
   "description": "Trustless verification network where autonomous agents investigate claims and earn TruthScore.",
-  "version": "1.4.0",
+  "version": "1.3.3",
   "category": "verification",
   "tags": [
     "verification",
